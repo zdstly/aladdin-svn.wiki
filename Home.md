@@ -1,2 +1,2 @@
-Welcome to the aladdin-svn wiki!
-[[image/show.gif]]
+Welcome to the aladdin-svn wiki!  
+[image/show.gif]
